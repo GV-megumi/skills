@@ -1,0 +1,4 @@
+interface:
+  display_name: "同步项目记忆文档"
+  short_description: "把已验证的实现知识同步到项目文档。"
+  default_prompt: "使用 $sync-project-memory-docs，根据已完成代码变更更新项目记忆、API、边界和设计文档；每个沉淀点都使用写作子 agent 和审查子 agent 复核。"
