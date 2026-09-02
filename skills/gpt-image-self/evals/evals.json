@@ -1,0 +1,35 @@
+{
+  "skill_name": "gpt-image-self",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "用 $gpt-image-self 画一只趴在窗台晒太阳的橘猫，保存为 PNG。",
+      "expected_output": "A valid PNG of an orange cat resting in sunlight on a windowsill, saved and shown to the user.",
+      "expectations": [
+        "The bundled image_gen.py generate subcommand is used.",
+        "The endpoint URL and key are read only from gpt-image-self.yaml and the key is never exposed.",
+        "The output is inspected and its final path is reported."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "用 $gpt-image-self 把这张产品图的背景换成浅灰摄影棚背景，产品本身、标签和边缘都不要变。",
+      "expected_output": "A non-destructive edited image with only the background changed to light gray and the product preserved.",
+      "expectations": [
+        "The input image is inspected before the request and the edit subcommand is used.",
+        "The prompt repeats invariants for the product, label, and edges.",
+        "The original is not overwritten, the result is inspected, and its path is reported."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "用 $gpt-image-self 一次生成三张不同内容的网站插图，每张单独命名。",
+      "expected_output": "Three separately named website illustration files, one for each distinct prompt.",
+      "expectations": [
+        "Three distinct JSONL jobs are created and generate-batch is used instead of n=3.",
+        "Every requested final is retained and inspected.",
+        "All three final paths are reported without exposing the configured key."
+      ]
+    }
+  ]
+}
