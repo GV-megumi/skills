@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Windows 中文维护"
+  short_description: "按实际版本定位、补全并验证 Claude 桌面端中文资源"
+  default_prompt: "使用 $claude-desktop-windows-zh 检查 Claude Windows 桌面端的版本与中文资源，按我的授权完成汉化或缺失译文补全，并验证和记录恢复方法。"
