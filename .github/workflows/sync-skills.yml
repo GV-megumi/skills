@@ -1,0 +1,84 @@
+name: Sync Upstream Skills
+
+on:
+  schedule:
+    # Daily at 02:00 UTC (10:00 Asia/Shanghai)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "How to apply upstream updates"
+        required: true
+        default: "pr"
+        type: choice
+        options:
+          - pr
+          - direct-push
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-upstream-skills
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run upstream sync
+        run: node scripts/sync-upstream.mjs --summary-file /tmp/sync-summary.md
+
+      - name: Check for changes
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+          cat /tmp/sync-summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Push directly to default branch
+        if: steps.changes.outputs.changed == 'true' && inputs.mode == 'direct-push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(skills): sync upstream skills"
+          git push origin HEAD:"${{ github.ref_name }}"
+
+      - name: Create or update Pull Request
+        if: steps.changes.outputs.changed == 'true' && inputs.mode != 'direct-push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SYNC_BRANCH: chore/sync-upstream-skills
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$SYNC_BRANCH"
+          git add -A
+          git commit -m "chore(skills): sync upstream skills"
+          git push --force origin "$SYNC_BRANCH"
+
+          EXISTING_PR=$(gh pr list --head "$SYNC_BRANCH" --base "${{ github.ref_name }}" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --body-file /tmp/sync-summary.md
+          else
+            gh pr create \
+              --base "${{ github.ref_name }}" \
+              --head "$SYNC_BRANCH" \
+              --title "chore(skills): sync upstream skills" \
+              --body-file /tmp/sync-summary.md
+          fi

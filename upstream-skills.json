@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "license": "MIT",
+      "skills": [
+        { "from": "skills/engineering/code-review", "to": "skills/code-review" },
+        { "from": "skills/engineering/codebase-design", "to": "skills/codebase-design" },
+        { "from": "skills/engineering/diagnosing-bugs", "to": "skills/diagnosing-bugs" },
+        { "from": "skills/engineering/domain-modeling", "to": "skills/domain-modeling" },
+        { "from": "skills/engineering/grill-with-docs", "to": "skills/grill-with-docs" },
+        { "from": "skills/engineering/implement", "to": "skills/implement" },
+        { "from": "skills/engineering/implement-spec", "to": "skills/implement-spec" },
+        { "from": "skills/engineering/improve-codebase-architecture", "to": "skills/improve-codebase-architecture" },
+        { "from": "skills/engineering/prototype", "to": "skills/prototype" },
+        { "from": "skills/engineering/retro", "to": "skills/retro" },
+        { "from": "skills/engineering/tdd", "to": "skills/tdd" },
+        { "from": "skills/engineering/to-spec", "to": "skills/to-spec" },
+        { "from": "skills/engineering/wayfinder", "to": "skills/wayfinder" },
+        { "from": "skills/productivity/grill-me", "to": "skills/grill-me" },
+        { "from": "skills/productivity/grilling", "to": "skills/grilling" },
+        { "from": "skills/productivity/handoff", "to": "skills/handoff" },
+        { "from": "skills/productivity/wait-what", "to": "skills/wait-what" },
+        { "from": "skills/productivity/writing-for-agents", "to": "skills/writing-for-agents" }
+      ]
+    },
+    {
+      "repo": "DreambigOu/ELI5",
+      "ref": "main",
+      "license": "MIT",
+      "skills": [
+        { "from": "skills/eli5", "to": "skills/eli5" }
+      ]
+    }
+  ]
+}
