@@ -97,12 +97,28 @@
       "treeSha": "587147dd230da299cc5e84971cb0a33f6676f8a6",
       "license": "MIT"
     },
+    "skills/pr": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "from": "skills/engineering/pr",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "treeSha": "00b896d811adffad747c7ca30078d909d60c7f93",
+      "license": "MIT"
+    },
     "skills/prototype": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/prototype",
       "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "treeSha": "e41d92e171f074a2b6887d8f6faca4a15c83d1ca",
+      "license": "MIT"
+    },
+    "skills/research": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "from": "skills/engineering/research",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "treeSha": "2f8f36af48796faed5c687c75bb650071631a984",
       "license": "MIT"
     },
     "skills/retro": {
