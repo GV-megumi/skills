@@ -5,8 +5,8 @@
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/code-review",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "a8ef561571acbb611de8ff19ba6da75b197c63a8",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "a9a6c457e738cf5761263878fb5a85c80b464b62",
       "license": "MIT"
     },
     "skills/codebase-design": {
@@ -29,8 +29,8 @@
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/domain-modeling",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "90d03a77a5adb39531a69455cbf1f9bf7ef4fcd1",
       "license": "MIT"
     },
     "skills/eli5": {
@@ -61,40 +61,40 @@
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/productivity/grilling",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
       "license": "MIT"
     },
     "skills/handoff": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/productivity/handoff",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "ce24892bd2d4b9e7fd5ac9b95c03175e18bef388",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "44fecd2acde867438e5373f50921487af6313a83",
       "license": "MIT"
     },
     "skills/implement": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/implement",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "40ddffb52da65368e3377acaa3fbc7b5683dc304",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "13f634ff0bde6f39cc7dc02bd775e9b685b70178",
       "license": "MIT"
     },
     "skills/implement-spec": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/implement-spec",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "407c196f5c88af53c71efc8f31ee37c02dbb12e7",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "6f66ee87766755135eb224aa763bfdd1ab8d6474",
       "license": "MIT"
     },
     "skills/improve-codebase-architecture": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/improve-codebase-architecture",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "587147dd230da299cc5e84971cb0a33f6676f8a6",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "613f044467ff738b3478f4bf1cdd876f34db7f74",
       "license": "MIT"
     },
     "skills/pr": {
@@ -109,8 +109,8 @@
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/prototype",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "e41d92e171f074a2b6887d8f6faca4a15c83d1ca",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "8772a89f74943327faafd692747b6cd778af7cca",
       "license": "MIT"
     },
     "skills/research": {
@@ -125,16 +125,16 @@
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/retro",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "335c1862a43da9d629abafdb79ca0c0de118be08",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "b7bdff12ff1cf78179978ea0d316cff643b0cbc7",
       "license": "MIT"
     },
     "skills/tdd": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/tdd",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "c1721392e602fd19c205036c1e79a375ffca7690",
       "license": "MIT"
     },
     "skills/to-spec": {
@@ -157,8 +157,8 @@
       "repo": "mattpocock/skills",
       "ref": "main",
       "from": "skills/engineering/wayfinder",
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "treeSha": "25da74eadc3e388b2f2a2cc716f3d44b2fb9dfe0",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "treeSha": "d1a09107256c675ba10ad0947ca14f348e68accd",
       "license": "MIT"
     },
     "skills/writing-for-agents": {
